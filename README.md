@@ -69,3 +69,6 @@ Given the regression results, I would recommend the following:
 * [Data](https://github.com/ntdoris/dsc-phase-2-project-v2-3/tree/main/data)
 * [Notebook](https://github.com/ntdoris/dsc-phase-2-project-v2-3/blob/main/student.ipynb)
 * [Presentation](https://github.com/ntdoris/dsc-phase-2-project-v2-3/blob/main/presentation.pdf)
+
+
+How can we make this better?
